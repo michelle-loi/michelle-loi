@@ -4,7 +4,7 @@
 
 I’m a software engineer passionate about creating unique, eye-catching designs.
 
-- 🌍 I'm based in Alberta, Canada
+- 🌍 I'm based in British Columbia, Canada
 - 🎓 I studied at the University of Calgary
 - 🚀🎮 Check out my portfolio — it’s inspired by a cyberpunk video game start menu!
 
